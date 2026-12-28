@@ -42,6 +42,7 @@ describing your product, and work through the pipeline.
 | regulation-navigator | Maps a product to its reimbursement pathway across CH, DE, FR, US, UK with prerequisites and timelines |
 | tariff-scout | Searches official reimbursement lists for existing codes and comparable products |
 | prisma-review | Runs a PRISMA 2020 systematic literature review: PICO, search, screening, diagram, synthesis |
+| jev-screen | Screens titles and abstracts for prisma-review with one yes/no judgment per PICO dimension; uncertain records go to a human reviewer |
 | economic-modeling | Builds and runs cost-effectiveness and budget-impact models through a deterministic engine |
 | ch-migel-application | Drafts a Swiss MiGeL (device list) application form |
 | ch-analysenliste-application | Drafts a Swiss Analysenliste (laboratory test) application form |
