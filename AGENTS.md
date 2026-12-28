@@ -5,7 +5,7 @@ This file is the entry point for AI agents entering this repository.
 ## What this repo is
 
 Open-source HEOR (Health Economics and Outcomes Research) and medical device
-market-access skills for AI agents. Nine skills, a deterministic economic
+market-access skills for AI agents. Ten skills, a deterministic economic
 modeling engine, and six jurisdictional reimbursement databases (CH, DE, FR,
 US). Works with Claude Code, Codex, Cursor, Gemini CLI, and any
 Agent-Skills-compatible harness.
@@ -18,6 +18,7 @@ the right. Load the SKILL.md from the path shown.
 | User intent | Skill | Path |
 |---|---|---|
 | "literature review", "PRISMA", "systematic search", "PICO" | prisma-review | `plugins/heor/skills/prisma-review/SKILL.md` |
+| "abstract screening", "title-abstract screen", "Jev" | jev-screen | `plugins/heor/skills/jev-screen/SKILL.md` |
 | "cost-effectiveness", "CEA", "BIA", "Markov", "ICER", "PSA" | economic-modeling | `plugins/heor/skills/economic-modeling/SKILL.md` |
 | "HTA report", "EUnetHTA", "Core Model", "dossier chapter" | eurhta-report | `plugins/heor/skills/eurhta-report/SKILL.md` |
 | "MiGeL", "Mittel- und Gegenständeliste", "Swiss device list application" | ch-migel-application | `plugins/heor/skills/ch-migel-application/SKILL.md` |

@@ -6,7 +6,7 @@
 [![CI](https://github.com/AliakseiT/heor-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/AliakseiT/heor-skills/actions/workflows/ci.yml)
 
 Open-source **HEOR (Health Economics and Outcomes Research)** and **medical
-device market-access** skills for AI agents. Nine skills covering the full
+device market-access** skills for AI agents. Ten skills covering the full
 reimbursement journey — from pathway selection to application drafting — backed
 by a deterministic economic modeling engine and six official reimbursement
 databases across Switzerland, Germany, France, and the USA.
@@ -42,6 +42,7 @@ describing your product, and work through the pipeline.
 | regulation-navigator | Maps a product to its reimbursement pathway across CH, DE, FR, US, UK with prerequisites and timelines |
 | tariff-scout | Searches official reimbursement lists for existing codes and comparable products |
 | prisma-review | Runs a PRISMA 2020 systematic literature review: PICO, search, screening, diagram, synthesis |
+| jev-screen | Screens titles and abstracts for prisma-review with one yes/no judgment per PICO dimension; uncertain records go to a human reviewer |
 | economic-modeling | Builds and runs cost-effectiveness and budget-impact models through a deterministic engine |
 | ch-migel-application | Drafts a Swiss MiGeL (device list) application form |
 | ch-analysenliste-application | Drafts a Swiss Analysenliste (laboratory test) application form |
@@ -101,7 +102,7 @@ Install as a Claude Code plugin (once published):
 ## Layout
 
 ```
-plugins/heor/skills/           9 skills, each with SKILL.md + references
+plugins/heor/skills/           10 skills, each with SKILL.md + references
 packages/heor-engine/          economic modeling engine (npm-publishable)
 data/{ch,de,fr,us}/            normalized reimbursement data (JSON, versioned)
 tools/data-pipeline/           fetch + normalize scripts (run by CI cron)
