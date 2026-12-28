@@ -6,7 +6,7 @@
 [![CI](https://github.com/AliakseiT/heor-skills/actions/workflows/ci.yml/badge.svg)](https://github.com/AliakseiT/heor-skills/actions/workflows/ci.yml)
 
 Open-source **HEOR (Health Economics and Outcomes Research)** and **medical
-device market-access** skills for AI agents. Nine skills covering the full
+device market-access** skills for AI agents. Ten skills covering the full
 reimbursement journey — from pathway selection to application drafting — backed
 by a deterministic economic modeling engine and six official reimbursement
 databases across Switzerland, Germany, France, and the USA.
@@ -101,7 +101,7 @@ Install as a Claude Code plugin (once published):
 ## Layout
 
 ```
-plugins/heor/skills/           9 skills, each with SKILL.md + references
+plugins/heor/skills/           10 skills, each with SKILL.md + references
 packages/heor-engine/          economic modeling engine (npm-publishable)
 data/{ch,de,fr,us}/            normalized reimbursement data (JSON, versioned)
 tools/data-pipeline/           fetch + normalize scripts (run by CI cron)
